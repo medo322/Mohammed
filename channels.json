@@ -20,7 +20,11 @@
         {
 "name": "BEIN SPORTS 1",
 "urls": [
+  "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_hd/index.m3u8",
+  "http://pluton-pro.com:80/live/3827748170/8297383173/175733.ts",
+  "http://4kiptv.cloud/live/starsharemulti10/39483492/652372.ts",
   "http://astott21.xyz:80/live/7Z6NN83Z1S236ZJ/gVUQGYSPwY/987011.ts",
+  "http://pluton-pro.com:80/live/3827748170/8297383173/477553.ts",
   "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1016994.ts",
   "http://falconpro.me/live/7445392366/2289886702/212349.ts",
   "http://dana8kone.com:8080/live/dilarsx1/cd679c264/275051.ts",
@@ -56,10 +60,11 @@
         {
           "name": "BEIN SPORTS 2",
           "urls": [
-            "http://iioollmazuy78.site:2052/live/22400103024712/84529037687385/677058.ts",
-            "http://iioollmazuy78.site:2052/live/22400103024712/84529037687385/677076.ts",
+            "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_hd/index.m3u8",
+            "http://pluton-pro.com:80/live/3827748170/8297383173/175731.ts",
+            "http://pluton-pro.com:80/live/3827748170/8297383173/175730.ts",
             "http://premium2.ottpro2.org/live/alexandre/5939369/13615.ts",
-            "http://dana8kone.com:8080/live/dilarsx1/cd679c264/275060.ts",
+            "http://pluton-pro.com:80/live/3827748170/8297383173/477552.ts",
             "http://cf-dana.com:8080/live/hegazyxmohamed1/hg74136950/579125.ts",
             "http://link.faltulog.org:2052/live/36750623403240/14750722182138/677076.ts",
             "http://gazal-net2.xyz:8080/live/0566084413/1394394776132208/325794.ts",
@@ -112,9 +117,11 @@
         {
           "name": "BEIN SPORTS 3",
           "urls": [
+            "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_hd/index.m3u8",
+            "http://pluton-pro.com:80/live/3827748170/8297383173/175729.ts",
             "http://4kiptv.cloud/live/starsharemulti10/39483492/652374.ts",
-            "http://iioollmazuy78.site:2052/live/22400103024712/84529037687385/677077.ts",
-            "http://iioollmazuy78.site:2052/live/22400103024712/84529037687385/677068.ts",
+            "http://pluton-pro.com:80/live/3827748170/8297383173/175728.ts",
+            "http://pluton-pro.com:80/live/3827748170/8297383173/477551.ts",
             "http://dana8kone.com:8080/live/dilarsx1/cd679c264/275059.ts",
             "http://link.faltulog.org:2052/live/36750623403240/14750722182138/677059.ts",
             "http://link.faltulog.org:2052/live/36750623403240/14750722182138/677077.ts",
@@ -150,7 +157,8 @@
         {
   "name": "BEIN SPORTS 3 4K",
   "urls": [
-    "http://hydraa.st/live/ghadax88/0569777788/415745.ts",
+    "http://pluton-pro.com:80/live/3827748170/8297383173/175693.ts",
+    "http://pluton-pro.com:80/live/3827748170/8297383173/175729.ts",
     "http://hydraa.st/live/ghadax88/0569777788/764860.ts",
     "https://website.ahmidiraq100.store/ch63/360p.m3u8",
     "http://hydraa.st/live/ghadax88/0569777788/415736.ts",
@@ -412,7 +420,7 @@
         {
           "name": "ALWAN SPORTS 1",
           "urls": [
-            "http://abc123.ovh:7355/live/PR6523893050583/6656879074588/232589.ts",
+            "http://getmyliontv.com:80/live/qWtBp8fA/ctwjZE3/609176.ts",
           "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu%406X%21PeD/232589.ts",
             "https://blcco.linkip.org/live/3461_.m3u8",
             "http://my99599.site:2095/live/Monzer685729139/196856302922/985801.ts",
