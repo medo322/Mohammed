@@ -115,7 +115,6 @@
         {
           "name": "BEIN SPORTS 3",
           "urls": [
-            "http://new.uploadnova.cfd/page/2501928a00514cbf/index.m3u8",
             "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_hd/index.m3u8",
             "http://worldcup4k.tv:80/live/8994432485/7135156053/569498.ts",
             "http://pluton-pro.com:80/live/3827748170/8297383173/175729.ts",
@@ -159,7 +158,6 @@
         {
   "name": "BEIN SPORTS 3 4K",
   "urls": [
-    "http://new.uploadnova.cfd:80/page/2501928a00514cbf/index-3.m3u8",
     "http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:fd:56:0d&stream=798830&extension=ts",
     "http://kenvixpro.online:8080/live/893747082774/403275543172/49600.ts",
     "http://pluton-pro.com:80/live/3827748170/8297383173/175693.ts",
