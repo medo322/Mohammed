@@ -115,6 +115,7 @@
         {
           "name": "BEIN SPORTS 3",
           "urls": [
+            "http://new.uploadnova.cfd/page/2501928a00514cbf/index.m3u8",
             "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_hd/index.m3u8",
             "http://worldcup4k.tv:80/live/8994432485/7135156053/569498.ts",
             "http://pluton-pro.com:80/live/3827748170/8297383173/175729.ts",
@@ -158,6 +159,7 @@
         {
   "name": "BEIN SPORTS 3 4K",
   "urls": [
+    "http://new.uploadnova.cfd:80/page/2501928a00514cbf/index-3.m3u8",
     "http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:fd:56:0d&stream=798830&extension=ts",
     "http://kenvixpro.online:8080/live/893747082774/403275543172/49600.ts",
     "http://pluton-pro.com:80/live/3827748170/8297383173/175693.ts",
@@ -423,9 +425,7 @@
         {
           "name": "ALWAN SPORTS 1",
           "urls": [
-            "http://getmyliontv.com:80/live/qWtBp8fA/ctwjZE3/609176.ts",
           "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu%406X%21PeD/232589.ts",
-            "http://my99599.site:2095/live/Monzer685729139/196856302922/985801.ts",
             "http://apk4k.org:80/live/salama01159670700/01159670700ssshhh/395863.ts",
             "http://dana8kone.com:8080/live/dilarsx1/cd679c264/353163.ts",
             "http://dana8kone.com:8080/live/dilarsx1/cd679c264/353182.ts",
@@ -470,9 +470,9 @@
         {
           "name": "ALWAN SPORTS 2",
           "urls": [
-            "http://getmyliontv.com:80/live/qWtBp8fA/ctwjZE3/609173.ts",
-            "http://dana8kone.com:8080/live/dilarsx1/cd679c264/353181.ts",
-            "http://dana8kone.com:8080/live/dilarsx1/cd679c264/353162.ts",
+            "http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/232590.ts",
+            "http://apk4k.org:80/live/salama01159670700/01159670700ssshhh/395864.ts",
+            "http://0000001100.shop:80/live/1432075471/6334652379/738874.ts",
             "http://185.191.126.127:8080/live/0566084413/1394394776132208/418115.ts",
             "http://185.191.126.127:8080/live/0566084413/1394394776132208/418116.ts",
             "https://blcco.linkip.org/live/3460_.m3u8",
