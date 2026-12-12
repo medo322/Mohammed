@@ -182,9 +182,9 @@
         {
           "name": "BEIN SPORTS 4",
           "urls": [
-            "http://activefrance.net:80/FNKSGVZ/6E341UA/18108",
+            "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017100.ts",
            "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_hd/index.m3u8",
-            "http://194.76.0.163/8zpo3GsVY7/beneficial2concern/652353?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
+            "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1016997.ts",
             "http://dana8kone.com:8080/live/dilarsx1/cd679c264/275071.ts",
             "http://dana8kone.com:8080/live/dilarsx1/cd679c264/275058.ts",
             "http://dana8kone.com:8080/live/dilarsx1/cd679c264/275048.ts",
@@ -428,6 +428,7 @@
         {
           "name": "ALWAN SPORTS 1",
           "urls": [
+            "http://familysmarttv.com:8080/live/36166307747410/35868825286763/847444.ts",
             "https://aboud1.cc.cd/live/MAX_Plus_b1/index.m3u8",
             "http://89.45.13.194:8080/live/22400103024712/84529037687385/542957.ts?token=yaXUfXU.cUbby.X.aHUdzbX.yHyadUbyfy.X.y.IQ.ts.570c1ab1a3769414c23ca3463c70b216f3befb14d3325ef6584e684ec6087c52...bGluay5mYWx0dWxvZy5vcmc6MjA1Mg==",
           "http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu%406X%21PeD/232589.ts",
@@ -475,7 +476,7 @@
         {
           "name": "ALWAN SPORTS 2",
           "urls": [
-            "http://activefrance.net:80/FNKSGVZ/6E341UA/1339230",
+            "http://familysmarttv.com:8080/live/36166307747410/35868825286763/847445.ts",
             "http://pro.netmos.ovh:7355/live/PR2055477969542/5230682660068/232590.ts",
             "http://apk4k.org:80/live/salama01159670700/01159670700ssshhh/395864.ts",
             "http://0000001100.shop:80/live/1432075471/6334652379/738874.ts",
