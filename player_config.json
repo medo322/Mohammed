@@ -1,0 +1,38 @@
+{
+  "http": {
+    "connect_timeout": 15000,
+    "read_timeout": 20000
+  },
+  "probe": {
+    "connect_timeout": 12000,
+    "read_timeout": 10000
+  },
+  "buffer": {
+    "min": 30000,
+    "max": 120000,
+    "start": 3000,
+    "rebuffer": 7000
+  },
+  "fallback": {
+    "auto_switch_delay": 5000,
+    "buffering_switch_delay": 8000,
+    "xtream_buffering_delay": 10000
+  },
+  "headers": {
+    "user_agent": "",
+    "referer": "",
+    "origin": "",
+    "cookie": ""
+  },
+  "hls": {
+    "target_offset": 2000
+  },
+  "rtsp": {
+    "force_tcp": false
+  },
+  "drm": {
+    "enabled": true,
+    "widevine": true,
+    "clearkey": true
+  }
+}
