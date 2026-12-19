@@ -6,9 +6,8 @@
     {
       "name": "ALFAGER SPORTS",
       "urls": [
-        "http://89.47.232.60:8080/live/22400103024712/84529037687385/231971.ts?token=yaXUfXU.acXcXdH.X.fbXbXHd.yHyfcafUcb.X.y.IQ.ts.ccc87b17a98baad9fe9d9bd705161166086abd0a36997a4d79a3e26810b6d5fa...bGluay5mYWx0dWxvZy5vcmc6MjA1Mg==",
-        "http://102.129.186.163:8080/live/22400103024712/84529037687385/602828.ts?token=yaXUfXU.aabyad.X.ycXbcbH.yHyffcXdda.X.y.IQ.ts.69629af0134c04e4ef618afcf1d76140fe4206a34e5c285d4b6311f95862ae20...bGluay5mYWx0dWxvZy5vcmc6MjA1Mg==",
-        "http://89.45.13.194:8080/live/22400103024712/84529037687385/601394.ts?token=yaXUfXU.ffbdzzX.X.yzUdfUz.yHyffcXHXy.X.y.IQ.ts.9c6744583eaebf13795f3ae5a837dfcb01f1e667e7f5b2d993f064168889f88a...bGluay5mYWx0dWxvZy5vcmc6MjA1Mg==",
+        "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017030.ts",
+        "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1016994.ts",
        "http://vod4k.cc/live/3143047387607546/7791912648/472863.ts",
         "http://kenvixpro.online:8080/live/893747082774/403275543172/51853.ts",
         "https://e.siar.us/live/ozfest.m3u8"
@@ -18,6 +17,7 @@
 "name": "BEIN SPORTS 1",
 "urls": [
   "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_hd/index.m3u8",
+  "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017103.ts",
   "https://new1.streamvenaro.cfd/page/09ebc96ac6144b52b0cd49e6f6812f52/index.m3u8",
   "http://103.75.70.213:8080/live/22400103024712/84529037687385/677012.ts?token=yaXUfXU.fcabcdc.X.yHyUbf.yHyaHfyXzU.X.y.IQ.ts.2f5069933a5b3712f4aab51f4e1e8b009b93beb13eee80a2311658cbbe7baf64...bGluay5mYWx0dWxvZy5vcmc6MjA1Mg==",
   "http://kenvixpro.online:8080/live/893747082774/403275543172/49522.ts",
@@ -433,7 +433,6 @@
         {
           "name": "ALWAN SPORTS 1",
           "urls": [
-            "http://102.129.186.91:8080/live/22400103024712/84529037687385/649708.ts?token=yaXUfXU.acUddf.X.UfHaXa.yHyfcafUaf.X.y.IQ.ts.1fc2370afefd97d1caf543fe411fe3ae154f6db2d6cbfad4d7785debdc25871e...bGluay5mYWx0dWxvZy5vcmc6MjA1Mg==",
             "http://familysmarttv.com:8080/live/36166307747410/35868825286763/847444.ts",
             "https://aboud1.cc.cd/live/MAX_Plus_b1/index.m3u8",
             "http://89.45.13.194:8080/live/22400103024712/84529037687385/542957.ts?token=yaXUfXU.cUbby.X.aHUdzbX.yHyadUbyfy.X.y.IQ.ts.570c1ab1a3769414c23ca3463c70b216f3befb14d3325ef6584e684ec6087c52...bGluay5mYWx0dWxvZy5vcmc6MjA1Mg==",
