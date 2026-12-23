@@ -6,6 +6,7 @@
     {
       "name": "ALFAGER SPORTS",
       "urls": [
+        "https://fajer-4u.b-cdn.net/1.m3u8",
         "http://xtreamutv.org/live/pvVrD1gEuh/Wty1TYowId/257.ts",
         "http://103.75.70.213:8080/live/22400103024712/84529037687385/231971.ts?token=yaXUfXU.aybaUHc.X.bUyUy.yHyfbzbcac.X.y.IQ.ts.5590b24c9a9fe3f68e32f3fccf19bfb03b774c3de2be0fe0c9b95e12c0106901...bGluay5mYWx0dWxvZy5vcmc6MjA1Mg==",
        "http://vod4k.cc/live/3143047387607546/7791912648/472863.ts",
@@ -1360,31 +1361,31 @@
     {
       "name": "ALFAGER 1",
       "urls": [
-        "http://kjd23k.space:2052/live/17810359400475/39215025645488/231971.ts"
+        "https://fajer-4u.b-cdn.net/1.m3u8"
       ]
     },
     {
       "name": "ALFAGER 2",
       "urls": [
-        "http://kjd23k.space:2052/live/17810359400475/39215025645488/231973.ts"
+        "https://fajer-4u.b-cdn.net/2.m3u8"
       ]
     },
     {
       "name": "ALFAGER 3",
       "urls": [
-        "http://kjd23k.space:2052/live/17810359400475/39215025645488/231975.ts"
+        "https://fajer-4u.b-cdn.net/3.m3u8"
       ]
     },
     {
       "name": "ALFAGER 4",
       "urls": [
-        "http://kjd23k.space:2052/live/17810359400475/39215025645488/231977.ts"
+        "https://fajer-4u.b-cdn.net/4.m3u8"
       ]
     },
     {
       "name": "ALFAGER 5",
       "urls": [
-        "http://kjd23k.space:2052/live/17810359400475/39215025645488/231979.ts"
+        "https://fajer-4u.b-cdn.net/5.m3u8"
       ]
     }
   ]
