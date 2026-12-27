@@ -6,19 +6,13 @@
     {
       "name": "ALFAGER SPORTS",
       "urls": [
-        "https://fajer-4u.b-cdn.net/1.m3u8",
-        "http://xtreamutv.org/live/pvVrD1gEuh/Wty1TYowId/257.ts",
-        "http://103.75.70.213:8080/live/22400103024712/84529037687385/231971.ts?token=yaXUfXU.aybaUHc.X.bUyUy.yHyfbzbcac.X.y.IQ.ts.5590b24c9a9fe3f68e32f3fccf19bfb03b774c3de2be0fe0c9b95e12c0106901...bGluay5mYWx0dWxvZy5vcmc6MjA1Mg==",
-       "http://vod4k.cc/live/3143047387607546/7791912648/472863.ts",
-        "http://kenvixpro.online:8080/live/893747082774/403275543172/51853.ts",
-        "https://e.siar.us/live/ozfest.m3u8"
+        "https://fajer-4u.b-cdn.net/1.m3u8"
       ]
     },
         {
 "name": "BEIN SPORTS 1",
 "urls": [
   "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_hd/index.m3u8",
-  "http://familysmarttv.com:8080/live/36166307747410/35868825286763/1017103.ts",
   "https://new1.streamvenaro.cfd/page/09ebc96ac6144b52b0cd49e6f6812f52/index.m3u8",
   "http://103.75.70.213:8080/live/22400103024712/84529037687385/677012.ts?token=yaXUfXU.fcabcdc.X.yHyUbf.yHyaHfyXzU.X.y.IQ.ts.2f5069933a5b3712f4aab51f4e1e8b009b93beb13eee80a2311658cbbe7baf64...bGluay5mYWx0dWxvZy5vcmc6MjA1Mg==",
   "http://kenvixpro.online:8080/live/893747082774/403275543172/49522.ts",
@@ -716,6 +710,7 @@
     {
       "name": "SHASHA SPORTS 1",
       "urls": [
+        "http://vod4k.cc/live/3143047387607546/7791912648/472863.ts",
         "https://213368-castr.akamaized.net/65bdf582e043b56b0868a081/live_48531dd0d68011f089c69d31d64066d9/index.m3u8",
         "http://silka.m3um9xplus.org:2052/live/10375497945304/24779171855387/651422.ts",
         "https://sport.redstv-yahaydeve.workers.dev/live/reds10.m3u8"
