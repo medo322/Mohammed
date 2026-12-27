@@ -1,4 +1,51 @@
 {
-  "packages": [],
-  "series": []
+  "packages": [
+    {
+      "id": "arabic",
+      "name": "مسلسلات عربية",
+      "logo": "",
+      "enabled": false,
+      "order": 1
+    }
+  ],
+  "series": [
+    {
+      "id": "series_example",
+      "package_id": "arabic",
+      "name": "اسم المسلسل",
+      "poster": "",
+      "enabled": false,
+      "order": 1,
+      "seasons": [
+        {
+          "id": "season_1",
+          "name": "الجزء الأول",
+          "enabled": false,
+          "order": 1,
+          "episodes": [
+            {
+              "id": "episode_1",
+              "number": 1,
+              "name": "",
+              "enabled": false,
+              "order": 1,
+              "links": [
+                {
+                  "url": "",
+                  "quality": "HD",
+                  "enabled": false
+                },
+                {
+                  "url": "",
+                  "quality": "SD",
+                  "enabled": false
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "episodes": []
+    }
+  ]
 }
