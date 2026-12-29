@@ -23,46 +23,6 @@
       "logo": "ic_series",
       "enabled": true,
       "order": 3
-    },
-    {
-      "id": "music",
-      "name": "الموسيقى",
-      "type": "music",
-      "logo": "ic_movies",
-      "enabled": true,
-      "order": 4,
-      "packages": [
-        {
-          "id": "arabic_music",
-          "name": "موسيقى عربية",
-          "enabled": true,
-          "order": 1,
-          "items": []
-        },
-        {
-          "id": "foreign_music",
-          "name": "موسيقى أجنبية",
-          "enabled": true,
-          "order": 2,
-          "items": []
-        }
-      ]
-    },
-    {
-      "id": "cartoons",
-      "name": "أفلام كارتون",
-      "type": "cartoons",
-      "enabled": true,
-      "order": 5,
-      "packages": [
-        {
-          "id": "tom_and_jerry",
-          "name": "توم وجيري",
-          "enabled": true,
-          "order": 1,
-          "items": []
-        }
-      ]
     }
   ]
 }
