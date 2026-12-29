@@ -23,6 +23,14 @@
       "logo": "ic_series",
       "enabled": true,
       "order": 3
+    },
+    {
+      "id": "music",
+      "name": "الموسيقى",
+      "type": "music",
+      "logo": "ic_movies",
+      "enabled": true,
+      "order": 4
     }
   ]
 }
