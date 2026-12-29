@@ -62,8 +62,15 @@
       "id": "test_mbc",
       "package_id": "arabic",
       "name": "MBC Bollywood",
+      "type": "channel",
       "poster": "http://vodkom.com/Logo/ARABSAUDIA/MBC_Bollywood_HD.png",
-      "url": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/20924.ts",
+      "links": [
+        {
+          "url": "http://familysmarttv.com:8080/live/36166307747410/35868825286763/20924.ts",
+          "quality": "HD",
+          "enabled": true
+        }
+      ],
       "enabled": true,
       "order": 1
     },
@@ -71,8 +78,15 @@
       "id": "war_001",
       "package_id": "action",
       "name": "لا هدوء على الجبهة الغربية",
+      "type": "movie",
       "poster": "",
-      "url": "https://archive.org/download/all-quiet-on-the-western-front-1930_202610/All%20Quiet%20on%20the%20Western%20Front%20%281930%29.ia.mp4",
+      "links": [
+        {
+          "url": "https://archive.org/download/all-quiet-on-the-western-front-1930_202610/All%20Quiet%20on%20the%20Western%20Front%20%281930%29.ia.mp4",
+          "quality": "Original",
+          "enabled": true
+        }
+      ],
       "enabled": true,
       "order": 1
     },
@@ -80,8 +94,15 @@
       "id": "war_002",
       "package_id": "action",
       "name": "الدم على الشمس",
+      "type": "movie",
       "poster": "",
-      "url": "https://dn801201.us.archive.org/0/items/BloodontheSun/BloodontheSun.mp4",
+      "links": [
+        {
+          "url": "https://dn801201.us.archive.org/0/items/BloodontheSun/BloodontheSun.mp4",
+          "quality": "Original",
+          "enabled": true
+        }
+      ],
       "enabled": true,
       "order": 2
     },
@@ -89,8 +110,15 @@
       "id": "war_003",
       "package_id": "action",
       "name": "العرض الكبير",
+      "type": "movie",
       "poster": "",
-      "url": "https://dn801207.us.archive.org/0/items/silent-the-big-parade/The%20Big%20Parade.mp4",
+      "links": [
+        {
+          "url": "https://dn801207.us.archive.org/0/items/silent-the-big-parade/The%20Big%20Parade.mp4",
+          "quality": "Original",
+          "enabled": true
+        }
+      ],
       "enabled": true,
       "order": 3
     },
@@ -98,8 +126,15 @@
       "id": "war_004",
       "package_id": "action",
       "name": "الأجنحة",
+      "type": "movie",
       "poster": "",
-      "url": "https://dn800206.us.archive.org/0/items/wings-silent-trimmed/Wings%20-%20Silent%20-%20Trimmed.ia.mp4",
+      "links": [
+        {
+          "url": "https://dn800206.us.archive.org/0/items/wings-silent-trimmed/Wings%20-%20Silent%20-%20Trimmed.ia.mp4",
+          "quality": "Original",
+          "enabled": true
+        }
+      ],
       "enabled": true,
       "order": 4
     },
@@ -107,8 +142,15 @@
       "id": "war_005",
       "package_id": "action",
       "name": "انبطح وتغطَّ",
+      "type": "movie",
       "poster": "",
-      "url": "https://archive.org/download/ArcherProductionsInc/DuckandC1951.mp4",
+      "links": [
+        {
+          "url": "https://archive.org/download/ArcherProductionsInc/DuckandC1951.mp4",
+          "quality": "Original",
+          "enabled": true
+        }
+      ],
       "enabled": true,
       "order": 5
     }
