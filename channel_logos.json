@@ -1,14 +1,44 @@
 {
-"logos": {
-"bein_sports": "https://raw.githubusercontent.com/medo322/Mohammed/main/bein_sports_new.png",
-"bein_tod": "https://raw.githubusercontent.com/medo322/Mohammed/main/bein_tod_new.png",
-"alwan_sports": "https://raw.githubusercontent.com/medo322/Mohammed/main/alwan_sports_new.png",
-"solo_sports": "https://raw.githubusercontent.com/medo322/Mohammed/main/solo_sports_new.png",
-"shasha_sports": "https://raw.githubusercontent.com/medo322/Mohammed/main/shasha_sports_new.png",
-"shahid_sports": "https://raw.githubusercontent.com/medo322/Mohammed/main/shahid_sports_new.png",
-"alkass_sports": "https://raw.githubusercontent.com/medo322/Mohammed/main/alkass_sports_new.png",
-"arabic_sports": "https://raw.githubusercontent.com/medo322/Mohammed/main/arabic_sports_v2.png",
-"alfager_sports": "https://raw.githubusercontent.com/medo322/Mohammed/main/alfager_sports_new.png",
-"english_sports": "https://raw.githubusercontent.com/medo322/Mohammed/main/english_sports_new.png"
-}
+  "categories": {
+    "bein": {
+      "name": "BEIN SPORTS",
+      "logo": "https://raw.githubusercontent.com/medo322/Mohammed/main/bein_sports_new.png"
+    },
+    "bein_tod": {
+      "name": "BEIN TOD",
+      "logo": "https://raw.githubusercontent.com/medo322/Mohammed/main/bein_tod_new.png"
+    },
+    "alwan": {
+      "name": "ALWAN SPORTS",
+      "logo": "https://raw.githubusercontent.com/medo322/Mohammed/main/alwan_sports_new.png"
+    },
+    "solo": {
+      "name": "SOLO SPORTS",
+      "logo": "https://raw.githubusercontent.com/medo322/Mohammed/main/solo_sports_new.png"
+    },
+    "shasha": {
+      "name": "SHAHSHА SPORTS",
+      "logo": "https://raw.githubusercontent.com/medo322/Mohammed/main/shasha_sports_new.png"
+    },
+    "shahid": {
+      "name": "SHAHID SPORTS",
+      "logo": "https://raw.githubusercontent.com/medo322/Mohammed/main/shahid_sports_new.png"
+    },
+    "alkass": {
+      "name": "ALKASS",
+      "logo": "https://raw.githubusercontent.com/medo322/Mohammed/main/alkass_sports_new.png"
+    },
+    "arabic_sports": {
+      "name": "ARABIC SPORTS",
+      "logo": "https://raw.githubusercontent.com/medo322/Mohammed/main/arabic_sports_v2.png"
+    },
+    "alfager": {
+      "name": "ALFAGER SPORTS",
+      "logo": "https://raw.githubusercontent.com/medo322/Mohammed/main/alfager_sports_new.png"
+    },
+    "english": {
+      "name": "ENGLISH SPORTS",
+      "logo": "https://raw.githubusercontent.com/medo322/Mohammed/main/english_sports_new.png"
+    }
+  }
 }
