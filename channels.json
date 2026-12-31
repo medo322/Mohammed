@@ -1386,6 +1386,29 @@
     }
   ]
 },
+    {
+  "name": "STARZPLAY SPORTS",
+  "channels": [
+    {
+      "name": "STARZPLAY SPORTS 1",
+      "urls": [
+        "http://familysmarttv.com:8080/live/36166307747410/35868825286763/363677.ts"
+      ]
+    },
+    {
+      "name": "STARZPLAY SPORTS 2",
+      "urls": [
+        "http://familysmarttv.com:8080/live/36166307747410/35868825286763/363678.ts"
+      ]
+    },
+    {
+      "name": "STARZPLAY SPORTS 3",
+      "urls": [
+        "http://familysmarttv.com:8080/live/36166307747410/35868825286763/363649.ts"
+      ]
+    }
+  ]
+}
 {
   "name": "ENGLISH SPORTS",
       "channels": [
